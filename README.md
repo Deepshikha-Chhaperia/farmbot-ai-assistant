@@ -50,7 +50,7 @@ FarmBot is a web application providing Indian farmers with:
 **[farmbot-ai-assistant.vercel.app](https://farmbot-ai.vercel.app/)**
 
 
-https://github.com/user-attachments/assets/4b3883a4-a14f-41f8-90f9-857c37aad1f2
+https://github.com/user-attachments/assets/812275f8-97bf-47d5-838c-1e1cd3f0c6e8
 
 
 ### Run Locally
